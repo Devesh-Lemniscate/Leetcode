@@ -1,5 +1,5 @@
 /*
- * Problem 1201: Ugly Number III
+ * Problem 1201: Ugly Number III (POTD)
  * Language: C++
  */
 class Solution {
