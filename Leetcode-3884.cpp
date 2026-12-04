@@ -1,5 +1,5 @@
 /*
- * Problem 3884: First Matching Character From Both Ends
+ * Problem 3884: First Matching Character From Both Ends (POTD)
  * Language: C++
  */
 class Solution {
